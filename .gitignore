@@ -1,0 +1,17 @@
+
+# Java
+*.class
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual env
+venv/
+
+# Data (future NavalCode index files)
+data/
